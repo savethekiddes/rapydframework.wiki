@@ -41,7 +41,7 @@ The output of "app.pyml":
 without preserving the original content (no type checking)
 - The layout isn't recursive. It's going to apply only in its directory, not in the subdirectories
 
-# Errors
+## Errors
 
 TBA. It's suggested not to create a "@error.pyml" file, as it could be reserved in the feature.
 
