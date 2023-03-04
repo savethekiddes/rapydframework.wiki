@@ -1,4 +1,4 @@
-# About Webpack
+## About Webpack
 To actually allow a complete developer experience, RapydFramework uses Webpack to bundle your Node modules inside a browser executable.
 
 A "package.json" file is generated automatically on the "--init" argument. An actual "webpack.config.js" file isn't generated because
