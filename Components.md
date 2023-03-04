@@ -1,5 +1,3 @@
-# Basic Component System
-
 RapydFramework comes with some custom tags to allow a basic component system.
 
 ## Standard Component
